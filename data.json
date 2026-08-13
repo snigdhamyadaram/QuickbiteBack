@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Campus Student",
+      "role": "student"
+    },
+    {
+      "id": 2,
+      "name": "Canteen Manager",
+      "role": "admin"
+    }
+  ],
+  "carts": {},
+  "nextOrderId": 1001,
+  "orders": [],
+  "products": [
+    {
+      "id": 1,
+      "name": "Masala Dosa",
+      "category": "Breakfast",
+      "price": 65,
+      "description": "Crisp dosa, spiced potatoes and chutneys.",
+      "available": false,
+      "emoji": "🥞",
+      "color": "#ffda9c"
+    },
+    {
+      "id": 2,
+      "name": "Paneer Tikka Bowl",
+      "category": "Bowls",
+      "price": 145,
+      "description": "Smoky paneer, herbed rice and salad.",
+      "available": true,
+      "emoji": "🥗",
+      "color": "#d7eed5"
+    },
+    {
+      "id": 3,
+      "name": "Classic Veg Burger",
+      "category": "Snacks",
+      "price": 85,
+      "description": "Crunchy patty, fresh lettuce and sauce.",
+      "available": false,
+      "emoji": "🍔",
+      "color": "#ffd1ba"
+    },
+    {
+      "id": 4,
+      "name": "Chilli Garlic Noodles",
+      "category": "Mains",
+      "price": 110,
+      "description": "Wok-tossed noodles with vegetables.",
+      "available": false,
+      "emoji": "🍜",
+      "color": "#f7d5b4"
+    },
+    {
+      "id": 5,
+      "name": "Cold Coffee",
+      "category": "Beverages",
+      "price": 55,
+      "description": "Creamy iced coffee topped with cocoa.",
+      "available": true,
+      "emoji": "🥤",
+      "color": "#d5bdab"
+    },
+    {
+      "id": 6,
+      "name": "Chocolate Brownie",
+      "category": "Desserts",
+      "price": 60,
+      "description": "Warm fudgy brownie with chocolate drizzle.",
+      "available": false,
+      "emoji": "🍫",
+      "color": "#e8d2b7"
+    }
+  ]
+}
